@@ -1,6 +1,6 @@
-# Manita
+# Record Clocks
 
-Manita explores a question about perception. How much of our experience of time and distance can we explain through the records available to an observer?
+How much of our experience of time and distance can we explain through the records available to an observer?
 
 ## First study · Can records make a clock?
 
@@ -53,7 +53,9 @@ The argument draws on [Bondi’s clock comparison](https://people.maths.ox.ac.uk
 
 ## Credits
 
-The project began with Mathilde’s intuition that two observers could experience the same sequence of events at different resolutions. She proposed the original model of fixed histories and freely chosen hops. The mathematical exploration, writing, Lean proofs and simulations were developed with help from OpenAI’s ChatGPT and Codex.
+The project began with Mathilde’s intuition that two observers could experience the same sequence of events at different resolutions. She proposed the original model of fixed histories and freely chosen hops. The mathematical exploration, writing, Lean proofs and simulations were developed with help from Astra 6.3 in Codex.
+
+OpenAI’s [Arithmetic Tensor Geometry](https://github.com/openai/math/tree/main/preprints/Arithmetic-tensor-geometry-December-11-2026) and [Anoop Madhusudanan’s relay experiment](https://github.com/amazedsaint/atg-special-relativity) inspired the question about relativity. The diary calculation uses the relationships between records directly.
 
 ## Reuse
 

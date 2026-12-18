@@ -54,7 +54,7 @@ In the slower case with a mean of 65,536 records, the ratio was 0.987. The dense
 
 The [source](paper/build.py) contains the text, original illustrations and rounded tables for this edition. The full numerical results are in [results](results/). Editing the CSV files alone will leave the printed tables unchanged.
 
-The published build used Python 3.12 and ReportLab 4.4.9. The layout uses locally installed Calibri, Georgia and Cambria fonts. The script looks in the Windows Fonts directory by default. You can point `MANITA_FONT_DIR` to a directory containing those font files.
+The published build used Python 3.12 and ReportLab 4.4.9. The layout uses locally installed Calibri, Georgia and Cambria fonts. The script looks in the Windows Fonts directory by default. You can point `RECORD_CLOCKS_FONT_DIR` to a directory containing those font files.
 
 ```sh
 python -m pip install reportlab==4.4.9

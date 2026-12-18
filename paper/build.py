@@ -1,4 +1,4 @@
-"""Build the illustrated Manita study with ReportLab. See REPRODUCE.md."""
+"""Build the illustrated Record Clocks study with ReportLab. See REPRODUCE.md."""
 
 from pathlib import Path
 from math import hypot
@@ -12,7 +12,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
 
 output = Path(__file__).resolve().parents[1] / 'Can records make a clock.pdf'
-fonts = Path(environ.get('MANITA_FONT_DIR', 'C:/Windows/Fonts'))
+fonts = Path(environ.get('RECORD_CLOCKS_FONT_DIR', 'C:/Windows/Fonts'))
 for name,font in [('R','calibri.ttf'),('B','calibrib.ttf'),('I','calibrii.ttf'),('BI','calibriz.ttf'),
                   ('H','georgia.ttf'),('HI','georgiai.ttf'),('HB','georgiab.ttf'),('M','cambria.ttc')]:
     pdfmetrics.registerFont(TTFont(name,str(fonts / font)))
@@ -33,7 +33,7 @@ rule='#D2DCD9'
 blue='#ECF1F4'
 c=canvas.Canvas(str(output),pagesize=A4,pageCompression=1, invariant=1)
 c.setTitle('Can records make a clock?')
-c.setAuthor('Mathilde · Manita')
+c.setAuthor('Mathilde · Record Clocks')
 c.setSubject('Time, distance and record order. Conditional results, counterexamples and a simulation.')
 num=0
 y=0
@@ -153,7 +153,7 @@ def echo(n):
     arrow(x(n),y+119,x(16),y+47)
     y+=168
 
-start('Manita   /   First study','Can records make a clock?',
+start('Record Clocks   /   First study','Can records make a clock?',
       'Imagine that everything about a life already exists. What could someone inside that life discover by comparing memories?')
 P('Spread four cards across a table. Every card shows a lamp glowing exactly the same red. Under the lamp, each card shows the impressions its observer carries.')
 def redcards():
@@ -496,6 +496,6 @@ source('Arithmetic tensor geometry','OpenAI, December 2026.',
 source('Three-relay geometry and special relativity','A. Madhusudanan, December 2026.',
        'The relay construction begins with spherical signal reach in Euclidean space and compares maxima across frames. The echo construction instead postulates regular cross-references.',
        'https://github.com/amazedsaint/atg-special-relativity')
-call('About Manita','The study began with Mathilde’s intuition about time and resolution. The text, mathematics, proofs and simulations were developed with AI assistance. The original writing and diagrams are available under CC0 1.0.')
+call('About Record Clocks','The study began with Mathilde’s intuition about time and resolution. The text, mathematics, proofs and simulations were developed with AI assistance. The original writing and diagrams are available under CC0 1.0.')
 end()
 c.save()
